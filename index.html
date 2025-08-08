@@ -23,12 +23,12 @@
   </header>
 
 
-<main>
-  <div class="analysisForm">
+  <main>
+    <form id="patientForm" aria-label="Patient form" action="#" method="post" class="analysisForm">
       <h1>Healthcare Data Analysis</h1>
       <div>
         <label for="name">Name:</label>
-        <input type="text" id="name">
+        <input type="text" id="name" name="name" required>
       </div>
       <div>
         <label>Gender:</label>
@@ -39,30 +39,32 @@
       </div>
       <div>
         <label for="age">Age:</label>
-        <input type="number" id="age">
+        <input type="number" name="age" id="age" required min="0" max="120">
       </div>
       <div>
         <label for="condition">Condition:</label>
-        <select id="condition">
+        <select id="condition" name="condition" required>
           <option value="">Select condition</option>
           <option value="Diabetes">Diabetes</option>
           <option value="Thyroid">Thyroid</option>
           <option value="High Blood Pressure">High Blood Pressure</option>
         </select>
       </div>
-      <button id="addPatient">Add Patient</button>
-      <h2>Analysis Report</h2>
-      <div id="report"></div>
-    </div>
-    <div class="searchCondition">
-      <div id="result"></div>
-    </div>
-  </div>
-  <script src="/src/health_analysis.ts" type="module"></script>
-</main>
-<footer>
-  <p>© 2025 Health Analysis Census</p>
-</footer>
+      <input type="submit" id="addPatient" value="Add Patient" class="btn">
+      </section>
+      <section>
+        <h2>Analysis Report</h2>
+        <div id="report"></div>
+        <div class="searchCondition">
+          <div id="result"></div>
+        </div>
+      </section>
+    </form>
+    <script src="/src/health_analysis.ts" type="module"></script>
+  </main>
+  <footer>
+    <p>© 2025 Health Analysis Census</p>
+  </footer>
 </body>
 
 </html>
