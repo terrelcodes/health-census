@@ -1,0 +1,7 @@
+.jj/
+node_modules/
+dist/
+output/
+.data/
+.env.*
+.DS_Store
